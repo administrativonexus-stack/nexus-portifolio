@@ -1,0 +1,217 @@
+[
+  {
+    "slug": "barbearia-premium",
+    "title": "Barbearia Premium",
+    "category": "Websites",
+    "description": "Site institucional moderno para barbearia de alto padrão, focado em conversão e agendamentos.",
+    "thumbnail": "/uploads/barbearia-premium/thumbnail-1779156022150.png",
+    "heroImage": "/uploads/barbearia-premium/hero-1779156026911.png",
+    "gallery": [
+      "/uploads/barbearia-premium/gallery-1-1779156041252.png",
+      "/uploads/barbearia-premium/gallery-2-1779156064721.png",
+      "/uploads/barbearia-premium/gallery-3-1779156070383.png",
+      "/uploads/barbearia-premium/gallery-4-1779156076360.png"
+    ],
+    "client": "Santorini Barbearia",
+    "objective": "Criar uma presença digital premium que reflita a qualidade do serviço e aumente o volume de agendamentos.",
+    "challenge": "O cliente usava um sistema de agendamento falho, faltava controle de agendamentos e o site antigo não transmitia a imagem de marca premium necessária para atrair clientes de alto padrão.",
+    "solution": "Desenvolvemos um site profissional com design moderno, integração de agendamento online, galeria de cortes e otimização SEO local para destacar a barbearia no Google Maps.",
+    "results": [
+      {
+        "label": "Aumento em agendamentos",
+        "value": "+320%"
+      },
+      {
+        "label": "Tempo de entrega",
+        "value": "5 dias"
+      },
+      {
+        "label": "Posição no Google Maps",
+        "value": "Top 3"
+      },
+      {
+        "label": "Taxa de conversão",
+        "value": "8.4%"
+      }
+    ]
+  },
+  {
+    "slug": "impports-iphone",
+    "title": "Importador de iPhones",
+    "category": "E-commerce",
+    "description": "E-commerce completo para importador de iPhones, com catálogo dinâmico e checkout simplificado.",
+    "thumbnail": "/uploads/impports-iphone/thumbnail-1779156183597.png",
+    "heroImage": "/uploads/impports-iphone/hero-1779156189662.png",
+    "gallery": [
+      "/uploads/impports-iphone/gallery-1-1779156194291.png",
+      "/uploads/impports-iphone/gallery-2-1779156196908.png",
+      "/uploads/impports-iphone/gallery-3-1779156210347.png",
+      "/uploads/impports-iphone/gallery-4-1779156221769.png"
+    ],
+    "client": "Paido iPhone",
+    "objective": "Atrair clientes e aumentar as vendas do importador de iPhones.",
+    "challenge": "O cliente dependia exclusivamente de indicações e não conseguia atingir novos clientes.",
+    "solution": "Landing page focada em conversão com galeria de produtos, botão de compra e integração com WhatsApp.",
+    "results": [
+      {
+        "label": "Reservas online no 1º mês",
+        "value": "+180"
+      },
+      {
+        "label": "Taxa de clique no CTA",
+        "value": "12.7%"
+      },
+      {
+        "label": "Tempo de entrega",
+        "value": "3 dias"
+      },
+      {
+        "label": "Avaliações Google",
+        "value": "4.9★"
+      }
+    ]
+  },
+  {
+    "slug": "clinica-fisio-terapia",
+    "title": "Clínica Fisioterapia",
+    "category": "Landing Pages",
+    "description": "Site profissional para clínica de fisioterapia com foco em autoridade e captação de pacientes.",
+    "thumbnail": "/uploads/clinica-fisio-terapia/thumbnail-1779157125246.png",
+    "heroImage": "/uploads/clinica-fisio-terapia/hero-1779156336103.png",
+    "gallery": [
+      "/uploads/clinica-fisio-terapia/gallery-1-1779156339297.png",
+      "/uploads/clinica-fisio-terapia/gallery-2-1779156341308.png",
+      "/uploads/clinica-fisio-terapia/gallery-3-1779156343087.png",
+      "/uploads/clinica-fisio-terapia/gallery-4-1779156346969.png"
+    ],
+    "client": "Fisioterapeuta",
+    "objective": "Transmitir credibilidade e facilitar o agendamento de consultas online.",
+    "challenge": "Pacientes potenciais não encontravam a profissional no Google e a concorrência local estava à frente.",
+    "solution": "Site com depoimentos, galeria de casos, SEO local avançado e Google Meu Negócio otimizado.",
+    "results": [
+      {
+        "label": "Novos pacientes/mês",
+        "value": "+45"
+      },
+      {
+        "label": "Posição Google Maps",
+        "value": "#1"
+      },
+      {
+        "label": "Tempo de entrega",
+        "value": "7 dias"
+      },
+      {
+        "label": "Taxa de retorno",
+        "value": "73%"
+      }
+    ]
+  },
+  {
+    "slug": "agencia-voos",
+    "title": "Agência de Viagens",
+    "category": "Websites",
+    "description": "Site institucional para agência de viagens, com foco em apresentação de pacotes e agendamento de viagens.",
+    "thumbnail": "/uploads/agencia-voos/thumbnail-1779156430244.png",
+    "heroImage": "/uploads/agencia-voos/hero-1779156434094.png",
+    "gallery": [
+      "/uploads/agencia-voos/gallery-1-1779156437157.png",
+      "/uploads/agencia-voos/gallery-2-1779156439518.png",
+      "/uploads/agencia-voos/gallery-3-1779156441794.png"
+    ],
+    "client": "American Voos",
+    "objective": "Expandir as vendas do Instagram para um site profissional que atraia clientes e facilite o processo de compra.",
+    "challenge": "A agencia dependia exclusivamente do Instagram e perdia clientes para concorrentes com sites mais completos.",
+    "solution": "Desenvolvemos um site moderno com catálogo de pacotes, sistema de agendamento integrado e otimização SEO local.",
+    "results": [
+      {
+        "label": "Aumento em receita",
+        "value": "+240%"
+      },
+      {
+        "label": "Ticket médio",
+        "value": "+35%"
+      },
+      {
+        "label": "Abandono de carrinho",
+        "value": "-52%"
+      },
+      {
+        "label": "Tempo de entrega",
+        "value": "10 dias"
+      }
+    ]
+  },
+  {
+    "slug": "fabrica-calcados",
+    "title": "Fábrica de Calçados",
+    "category": "E-commerce",
+    "description": "E-commerce completo para fábrica de calçados, com catálogo dinâmico e checkout simplificado.",
+    "thumbnail": "/uploads/fabrica-calcados/thumbnail-1779156536533.png",
+    "heroImage": "/uploads/fabrica-calcados/hero-1779156539231.png",
+    "gallery": [
+      "/uploads/fabrica-calcados/gallery-1-1779156545027.png",
+      "/uploads/fabrica-calcados/gallery-2-1779156547451.png",
+      "/uploads/fabrica-calcados/gallery-3-1779156551000.png",
+      "/uploads/fabrica-calcados/gallery-4-1779156557318.png"
+    ],
+    "client": "Sandálias Tais Cordeiro",
+    "objective": "Criar uma loja online com foco em conversão de clientes atacadistas para expandir as vendas além do Instagram.",
+    "challenge": "A fábrica dependia exclusivamente do Instagram e não conseguia atingir clientes atacadistas que não a conheciam.",
+    "solution": "Desenvolvemos um e-commerce moderno com catálogo de produtos, sistema de checkout integrado e otimização SEO para atrair clientes atacadistas.",
+    "results": [
+      {
+        "label": "Posicionamento de mercado",
+        "value": "Premium"
+      },
+      {
+        "label": "Leads qualificados/mês",
+        "value": "+28"
+      },
+      {
+        "label": "Taxa de fechamento",
+        "value": "+41%"
+      },
+      {
+        "label": "Ticket médio dos clientes",
+        "value": "+2.3×"
+      }
+    ]
+  },
+  {
+    "slug": "floricultura-digital",
+    "title": "Floricultura Digital",
+    "category": "E-commerce",
+    "description": "eCommerce completo para floricultura, com catálogo dinâmico, checkout simplificado e integração com WhatsApp.",
+    "thumbnail": "/uploads/floricultura-digital/thumbnail-1779156663080.png",
+    "heroImage": "/uploads/floricultura-digital/hero-1779156667898.png",
+    "gallery": [
+      "/uploads/floricultura-digital/gallery-1-1779156673570.png",
+      "/uploads/floricultura-digital/gallery-2-1779156676741.png",
+      "/uploads/floricultura-digital/gallery-3-1779156679275.png",
+      "/uploads/floricultura-digital/gallery-4-1779156684179.png"
+    ],
+    "client": "A Casa Flores",
+    "objective": "Criar uma loja online para expandir as vendas além do Instagram e facilitar o processo de compra para os clientes.",
+    "challenge": "A floricultura não tinha uma apresentação e perdia muito tempo tentando apresentá-la para clientes potenciais, além de depender exclusivamente do Instagram para vendas.",
+    "solution": "Desenvolvemos um e-commerce moderno com catálogo de produtos, sistema de checkout integrado e otimização SEO para atrair clientes locais e facilitar as vendas online.",
+    "results": [
+      {
+        "label": "Horas economizadas/semana",
+        "value": "21h"
+      },
+      {
+        "label": "Aumento em vendas",
+        "value": "+67%"
+      },
+      {
+        "label": "Taxa de no-show",
+        "value": "-78%"
+      },
+      {
+        "label": "Satisfação dos clientes",
+        "value": "4.9/5"
+      }
+    ]
+  }
+]
