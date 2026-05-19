@@ -9,9 +9,6 @@ out/
 .env.local
 .env*.local
 
-# Uploads (imagens dos projetos — ficam só no servidor)
-public/uploads/
-
 # OS
 .DS_Store
 Thumbs.db
